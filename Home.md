@@ -10,3 +10,6 @@ La partie objectif du README est faite avec une version en français et une en a
 
 ## 27/11/2025
 La bêta du projet est faite, on peut ajouter des widgets, mais on ne peut pas les déplacés. On a un pour la météo, notes, to do list, calendrier, actualités et l’horloge. La météo peut juste afficher celle de Paris pour l’instant et les actualités sont juste des place holder pour l’instant.
+
+## 08/12/2025
+Finalisation du system de compte permettant de sauvegarder ses modifications en se connectant.
