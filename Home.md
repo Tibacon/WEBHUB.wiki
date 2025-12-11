@@ -13,3 +13,6 @@ La bêta du projet est faite, on peut ajouter des widgets, mais on ne peut pas l
 
 ## 08/12/2025
 Finalisation du system de compte permettant de sauvegarder ses modifications en se connectant.
+
+## 11/12/2025
+Réparation du widget calendrier, qui n'affiche pas les taches mis dans le widget tache
